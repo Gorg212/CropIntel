@@ -10,3 +10,4 @@
 1. You need to have uv installed in your system: [Website](https://docs.astral.sh/uv/)
 2. Run `uv sync`
 3. Go to project root and run: `uv run CropIntelModel.py`
+4. Launch the HTML file and test with any black rot leaf
